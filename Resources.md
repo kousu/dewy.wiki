@@ -9,3 +9,6 @@
 
 # Speech recognition with Python
 * [SpeechRecognition] (https://github.com/Uberi/speech_recognition), a Python library for speech recognition. Link includes descriptions of several relevant speech recognition APIs.
+
+# Automatic video tagging
+* [Scott Ge](http://scottge.net/2015/06/30/automatic-image-and-video-tagging/) has consolidated some research on automatic video tagging.
