@@ -14,4 +14,4 @@
 * Scott Ge has consolidated [some research on automatic video tagging](http://scottge.net/2015/06/30/automatic-image-and-video-tagging/).
 
 # Splitting video files
-* [stackoverflow solution using ffmpeg](http://superuser.com/questions/1044444/how-do-i-use-ffmpeg-to-split-a-video-into-images-and-then-reassemble-exactly-the)
+* [Thumbnail every x seconds](https://trac.ffmpeg.org/wiki/Create%20a%20thumbnail%20image%20every%20X%20seconds%20of%20the%20video)
