@@ -4,8 +4,9 @@
     * [Install internetarchive package](https://internetarchive.readthedocs.io/en/latest/installation.html)
         * This gives you the ia command line tool
     * Create internet archive account
-    * Run     `ia configure`     using account details
-
+    * Run `ia configure` using account details
+    * Using [this](https://gareth.halfacree.co.uk/2013/04/bulk-downloading-collections-from-archive-org) for additional reference, run `ia download --search='collection:trumparchive' --no-directories --glob=\*mp4`
+    * Change glob argument as necessary
 
 
 # Facial recognition with Python
