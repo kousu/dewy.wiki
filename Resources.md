@@ -10,13 +10,27 @@
 
 
 # Facial recognition with Python
+
+There are two steps to identifying faces in images: facial _detection_, which finds bounding rectangles around faces and extracts the images in them, and facial _recognition_ which runs a classifier on that.
+
+Here are some general libraries:
+
 * [The OpenCV (Open Source Computer Vision) library](http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html)
+* [libccv](http://libccv.org/)
+
+
 * [Facial-Recognition](https://github.com/axelbellec/Facial-Recognition), a Python wrapper for OpenCV
+    * The [same idea](https://github.com/shantnu/FaceDetect) with sketchier code but [a nice writeup](https://realpython.com/blog/python/face-recognition-with-python/)
+    * The [same idea](http://liuliu.me/ccv/js/nss/) in javascript, for comparison; and look [even more](https://github.com/mtschirs/js-objectdetect#performance)
+
+Recognition
+
 * Scikit learn provides a [tutorial](http://scikit-learn.org/stable/auto_examples/applications/face_recognition.html) for facial recognition using eigenfaces and SVMs.
 * [bob.bio packages](http://pythonhosted.org/bob.bio.base/index.html) provide functionality to run biometric recognition algorithms.
 
 # Speech recognition with Python
-* [SpeechRecognition] (https://github.com/Uberi/speech_recognition), a Python library for speech recognition. Link includes descriptions of several relevant speech recognition APIs.
+* [SpeechRecognition] (https://github.com/Uberi/speech_recognition), a Python library for speech recognition. Link 
+includes descriptions of several relevant speech recognition APIs.
 
 # Automatic video tagging
 * Scott Ge has consolidated [some research on automatic video tagging](http://scottge.net/2015/06/30/automatic-image-and-video-tagging/).
