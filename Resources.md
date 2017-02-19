@@ -2,8 +2,9 @@
 * [The Internet Archive API](https://archive.org/help/aboutsearch.htm)
 * To download files from the trump archive:
     * [Install internetarchive package](https://internetarchive.readthedocs.io/en/latest/installation.html)
+        * This gives you the ia command line tool
     * Create internet archive account
-    * Run ia configure
+    * Run     `ia configure`     using account details
 
 
 
