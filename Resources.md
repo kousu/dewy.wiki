@@ -1,7 +1,7 @@
 # Getting IA Data
 * [The Internet Archive API](https://archive.org/help/aboutsearch.htm)
 * To download files from the trump archive:
-*     (Install internetarchive package)[https://internetarchive.readthedocs.io/en/latest/installation.html]
+*     [Install internetarchive package](https://internetarchive.readthedocs.io/en/latest/installation.html)
 
 # Facial recognition with Python
 * [The OpenCV (Open Source Computer Vision) library](http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html)
