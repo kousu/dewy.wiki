@@ -9,7 +9,7 @@ and have metadata about video.mp4 extracted ((to a subfolder? to a specified out
 
 ## Face Tagger
 
-The face tagger reads video files and outputs names attached to intervals of the.
+The face tagger reads video files and outputs names attached to intervals of time in the video, representing the regions where each distinct person was seen.
 
 Because our target video content is open ended, we plan to use a semi-supervised approach: we have a training set of known faces with known names that we use to teach our model to try to recognize faces extracted from the input. Recognized faces get tagged, and anyone unrecognized (as measured by our classifier's internal confidence metric) gets output to a supervisor user, who then manually adds them to the training set with a tag.
 
