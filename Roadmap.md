@@ -19,9 +19,13 @@ The detailed spec for how to go about this follows.
 
 The master face tagger script is run like
 ```
-dewy_faces vid
+faces vid
 ```
-and outputs (...)
+and outputs
+
+```
+
+```
 
 To do this, it uses a data pipeline like this:
 
@@ -63,7 +67,7 @@ v2
 tag_faces -t labelled/ vid.mp4
 ```
 
- - train model, store in RAM
+ - train facial recognizer, store in RAM
  - loop:
     - opencv -> frames (*inlining with opencv avoids incurring disk I/O slowness from writing and reading frames which we're just going to delete*)
     - frames -> faces (again, in memory)
@@ -73,7 +77,11 @@ Note: the one advantage of using ffmpeg: it has an easily tunable dropout rate w
 
 v3
 
-Eventually training the model for each video will get too large, so at that point:
+Parallelize.
+
+v4
+
+Eventually training the facial recognizer for each video will get too slow, so at that point:
 
 1. `facial_train labelled/` -> model.bin
 2. `tag_faces -m model.bin vid.mp4`
@@ -81,7 +89,11 @@ Eventually training the model for each video will get too large, so at that poin
 
 `facial_train` can be run from cron(8) or after a batch of users come through and provide training labels.
 
-v4
+v5
+
+For the recognized faces, reduce lists of timestamps to lists of intervals.
+
+v6
 
 Apply some unsupervised facial recognition in order to helpfully bucket the unrecognized folder futher into subfolders; but the user can still manually override its decisions just by moving the output faces somewhere.
 
