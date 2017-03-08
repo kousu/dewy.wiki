@@ -39,7 +39,9 @@ It looks like this is an active research area, but it seems to be far enough alo
 * [T. Cour, B. Sapp, C. Jordan, B. Taskar. Learning from ambiguously labeled images. IEEE Conference on Computer Vision and Pattern Recognition. 2009.](https://doi.org/10.1109/cvprw.2009.5206667) ([demo](https://www.youtube.com/watch?v=UWrjiF4Uyzg))
 * [T. Barbu, “Unsupervised SIFT-based Face Recognition Using an Automatic Hierarchical Agglomerative Clustering Solution,” Procedia Computer Science, vol. 22, pp. 385–394, 2013.](https://www.researchgate.net/profile/Tudor_Barbu/publication/236417612_Unsupervised_SIFT-based_Face_Recognition_Using_an_Automatic_Hierarchical_Agglomerative_Clustering_Solution/links/55f3ef1e08ae1d980394b433.pdf)
 * [B. Raytchev and H. Murase, “Unsupervised face recognition by associative chaining,” Pattern Recognition, vol. 36, no. 1, pp. 245–257, Jan. 2003.](https://doi.org/10.1016/s0031-3203(02)00068-7)
-* [Blarg, "Make America Kittens Again"](https://chrome.google.com/webstore/detail/make-america-kittens-agai/klchnmggepghlcolikgaekpibclpmgcm)
+
+# Related Works
+* [Make America Kittens Again](https://chrome.google.com/webstore/detail/make-america-kittens-agai/klchnmggepghlcolikgaekpibclpmgcm)
 
 # Speech recognition with Python
 * [SpeechRecognition] (https://github.com/Uberi/speech_recognition), a Python library for speech recognition. Link 
