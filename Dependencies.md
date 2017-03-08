@@ -26,8 +26,8 @@ E.g. For a MacOS user whose default interpreter is Python2, but wants to run the
 ```
 $ brew tap homebrew/science
 $ brew info opencv3
-$ brew install opencv3 _# A Python2 wrapper for OpenCV3 is now installed_
-$ pip3 install opencv-python _# Install the wrapper for Python3_
+$ brew install opencv3 # A Python2 wrapper for OpenCV3 is now installed
+$ pip3 install opencv-python # Install the wrapper for Python3
 ```
 
 # Command-line utilities
