@@ -135,7 +135,7 @@ Given these text files, there are some directions we can go:
 
 ## Interface
 
-The long term goal is that videos should become hyperlinked by their metadata, much like [OpenParliament](https://openparliament.ca/search/?q=%22rights+and+freedoms%22) or [GovTrack](https://www.govtrack.us/congress/votes) do for legislation and the legislative process. A webapp is probably the simplest and most accessible way to provide this. For reference, the [Internet Archive](http://archive.org/details/trumparchive) has already built a useful beginning, but it's worth prototyping our own design.
+The long term goal is that videos should become hyperlinked by their metadata, much like [OpenParliament](https://openparliament.ca/search/?q=%22rights+and+freedoms%22) or [GovTrack](https://www.govtrack.us/congress/votes) do for legislation and the legislative process. Character co-occurence can be mapped. A webapp is probably the simplest and most accessible way to provide this. For reference, the [Internet Archive](http://archive.org/details/trumparchive) has already built a useful beginning, but it's worth prototyping our own design.
 
 In addition to cross-referencing, there should be an interface that crowd-sources labels for the unrecognized faces.
 
