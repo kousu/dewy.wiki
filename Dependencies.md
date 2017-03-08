@@ -17,6 +17,19 @@ $ brew info opencv
 $ brew install opencv
 ```
 
+If you're using Python3, you'll need to install opencv3.
+
+*Note:* This will install a Python wrapper for the OpenCV library using your system's default Python interpreter. *If you want to run this library on a version of Python other than the default interpreter*, install an additional version of opencv-python, the Python wrapper, using a Python package installer for your preferred Python interpreter.
+
+E.g. For a MacOS user whose default interpreter is Python2, but wants to run the library using Python3:
+
+```
+$ brew tap homebrew/science
+$ brew info opencv3
+$ brew install opencv3 _# A Python2 wrapper for OpenCV3 is now installed_
+$ pip3 install opencv-python _# Install the wrapper for Python3_
+```
+
 # Command-line utilities
 
 - ffmpeg (To install on MacOS with homebrew, type `brew install ffmpeg` in the command line.)
