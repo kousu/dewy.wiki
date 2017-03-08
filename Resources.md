@@ -40,9 +40,6 @@ It looks like this is an active research area, but it seems to be far enough alo
 * [T. Barbu, “Unsupervised SIFT-based Face Recognition Using an Automatic Hierarchical Agglomerative Clustering Solution,” Procedia Computer Science, vol. 22, pp. 385–394, 2013.](https://www.researchgate.net/profile/Tudor_Barbu/publication/236417612_Unsupervised_SIFT-based_Face_Recognition_Using_an_Automatic_Hierarchical_Agglomerative_Clustering_Solution/links/55f3ef1e08ae1d980394b433.pdf)
 * [B. Raytchev and H. Murase, “Unsupervised face recognition by associative chaining,” Pattern Recognition, vol. 36, no. 1, pp. 245–257, Jan. 2003.](https://doi.org/10.1016/s0031-3203(02)00068-7)
 
-# Related Works
-* [Make America Kittens Again](https://chrome.google.com/webstore/detail/make-america-kittens-agai/klchnmggepghlcolikgaekpibclpmgcm)
-
 # Speech recognition with Python
 * [SpeechRecognition] (https://github.com/Uberi/speech_recognition), a Python library for speech recognition. Link 
 includes descriptions of several relevant speech recognition APIs.
@@ -52,3 +49,6 @@ includes descriptions of several relevant speech recognition APIs.
 
 # Splitting video files
 * [Thumbnail every x seconds](https://trac.ffmpeg.org/wiki/Create%20a%20thumbnail%20image%20every%20X%20seconds%20of%20the%20video): `ffmpeg -i myvideo.avi -vf fps=1/60 img%03d.jpg`
+
+# Related Works
+* [Make America Kittens Again](https://chrome.google.com/webstore/detail/make-america-kittens-agai/klchnmggepghlcolikgaekpibclpmgcm)
