@@ -21,13 +21,13 @@ The master face tagger script is run like
 ```
 faces vid.ext
 ```
-and outputs who is in each frame of the video:
+and outputs who is in each region of the video:
 
 ```
-frame NN: Albert
-frame NN: Frank
-frame YY: Nyogma
-frame ZZ: Ho Chin
+[00:13 - 01:22] Albert
+[00:23 - 00:54] Frank
+[01:25 - 03:36] Nyogma
+[03:43 - 07:23] Ho Chin
 ```
 
 plus as a side effect, the unrecognized faces as cropped and saved
