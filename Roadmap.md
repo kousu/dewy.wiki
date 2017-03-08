@@ -26,10 +26,19 @@ and outputs (...)
 To do this, it uses these subprograms:
 
 ```
-faces vid.mp4 | frames |* faces | tag --training | { recognized name as text, unrecognized face as image }
+faces vid.mp4 | frames |* faces | tag --training | { recognized name as text, unrecognized face as image } | 
 ```
 
 To train the face recognize
+
+
+### Validation
+
+As we work we need to sanity check our work.
+
+One way to do this is to write unit tests, though this is tricky to do with machine learning because all the numbers change all the time and it's a wild and crazy ride through a funhouse of clowns.
+
+The other sanity check is to do some sort of statistical validation?!
 
 ## Voice Tagger
 
