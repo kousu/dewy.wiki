@@ -23,14 +23,15 @@ dewy_faces vid
 ```
 and outputs (...)
 
-To do this, it uses these subprograms:
+To do this, it uses a data pipeline like this:
 
 ```
-faces vid.mp4 | frames |* faces | tag --training | { recognized name as text, unrecognized face as image } | 
+vid.mp4 | frames |* faces | tag --training_set training_folder/ | ({ recognized name as text, unrecognized face as image }, timestamp) *|* (interval, name)
 ```
 
-To train the face recognize
+(note: |* means a fan-out to a list of subitems, *| means an aggregation).
 
+As a by-product this pipeline produces a folder of unrecognized faces in `unclassified/`; the user should then go and hand-classify this. In theory, over time, the number of unrecognized faces should drop as more training data is constructed.
 
 ### Validation
 
@@ -57,3 +58,11 @@ Given these text files, there are some directions we can go:
 * Research project: Archive.org's [TV archive](https://archive.org/details/tv?time=2017&q=New%20York) puts topic frequency tags [on each video](https://archive.org/details/KGO_20170117_120000_America_This_Morning/start/939/end/999). What are these? n-grams? And what are the details? They have some strange behaviour, like listing "New York" when not "New" nor "York".
 * Improve the n-gram modeller.
 * Apply [LDA](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) or other [topic modelling](https://www.cs.princeton.edu/~blei/topicmodeling.html) algorithms approaches.
+
+## UI
+
+The long term goal is that videos should become hyperlinked with their metadata, much like [OpenParliament](https://openparliament.ca/search/?q=%22rights+and+freedoms%22) or [GovTrack](https://www.govtrack.us/congress/votes). A webapp is probably the simplest and most accessible way to do this. The [Internet Archive](http://archive.org/details/trumparchive) has already built this.
+
+As an additional UI feature, there should be a page for crowd-sourcing tags for unrecognized faces.
+
+Once we have something useful, we should reach out to the internet archive and see if they would like to integrate. At that point, we need to think much harder about compartmentalization and security.
