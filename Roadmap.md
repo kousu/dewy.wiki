@@ -61,8 +61,8 @@ Given these text files, there are some directions we can go:
 
 ## UI
 
-The long term goal is that videos should become hyperlinked with their metadata, much like [OpenParliament](https://openparliament.ca/search/?q=%22rights+and+freedoms%22) or [GovTrack](https://www.govtrack.us/congress/votes). A webapp is probably the simplest and most accessible way to do this. The [Internet Archive](http://archive.org/details/trumparchive) has already built this.
+The long term goal is that videos should become hyperlinked with their metadata, much like [OpenParliament](https://openparliament.ca/search/?q=%22rights+and+freedoms%22) or [GovTrack](https://www.govtrack.us/congress/votes). A webapp is probably the simplest and most accessible way to do this. For reference, the [Internet Archive](http://archive.org/details/trumparchive) has already built a useful beginning to this. At that point, we need to think much harder about compartmentalization and security.
 
 As an additional UI feature, there should be a page for crowd-sourcing tags for unrecognized faces.
 
-Once we have something useful, we should reach out to the internet archive and see if they would like to integrate. At that point, we need to think much harder about compartmentalization and security.
+Once we have something useful, we should reach out to the Internet Archive and see if they would like to integrate our work.
