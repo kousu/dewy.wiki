@@ -33,6 +33,58 @@ vid.mp4 | frames |* faces | tag --training_set training_folder/ | ({ recognized 
 
 As a by-product this pipeline produces a folder of unrecognized faces in `unclassified/`; the user should then go and hand-classify this. In theory, over time, the number of unrecognized faces should drop as more training data is constructed.
 
+### Potential revision pathway
+
+v0
+
+```
+vid_extract_faces vid.mp4
+```
+
+- ffmpeg -> frames/ folder
+- loop:
+   - frames/ -> faces/
+
+
+v1
+
+```
+tag_faces -t labelled/ vid.mp4
+```
+
+- ffmpeg -> frames/ folder
+- loop:
+   - frames -> faces
+   - faces -> train the facial recognizer -> labels, or bin them unrecognized
+
+v2
+
+```
+tag_faces -t labelled/ vid.mp4
+```
+
+ - train model, store in RAM
+ - loop:
+    - opencv -> frames (*inlining with opencv avoids incurring disk I/O slowness from writing and reading frames which we're just going to delete*)
+    - frames -> faces (again, in memory)
+    - faces -> labels, or bin them unrecognized
+
+Note: the one advantage of using ffmpeg: it has an easily tunable dropout rate with `fps=`, which can speed up the process immensely. Of course, we can replicate this in python just by adding `continue`s.
+
+v3
+
+Eventually training the model for each video will get too large, so at that point:
+
+1. `facial_train labelled/` -> model.bin
+2. `tag_faces -m model.bin vid.mp4`
+  - same as before, but instead of training the model, it's loaded from disk
+
+`facial_train` can be run from cron(8) or after a batch of users come through and provide training labels.
+
+v4
+
+Apply some unsupervised facial recognition in order to helpfully bucket the unrecognized folder futher into subfolders; but the user can still manually override its decisions just by moving the output faces somewhere.
+
 ### Validation
 
 As we work we need to sanity check our work.
@@ -40,6 +92,8 @@ As we work we need to sanity check our work.
 One way to do this is to write unit tests, though this is tricky to do with machine learning because all the numbers change all the time and it's a wild and crazy ride through a funhouse of clowns.
 
 The other sanity check is to do some sort of statistical validation?!
+
+An important thing to check is bias built in by the structure of our data or algorithm; is our facial recognition [racist](http://boingboing.net/2016/02/05/big-data-ethics-racially-bias.html)? There's a [paper](https://arxiv.org/abs/1610.02413) which provides just such a test.
 
 ## Voice Tagger
 
@@ -59,10 +113,12 @@ Given these text files, there are some directions we can go:
 * Improve the n-gram modeller.
 * Apply [LDA](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) or other [topic modelling](https://www.cs.princeton.edu/~blei/topicmodeling.html) algorithms approaches.
 
-## UI
+## Interface
 
-The long term goal is that videos should become hyperlinked with their metadata, much like [OpenParliament](https://openparliament.ca/search/?q=%22rights+and+freedoms%22) or [GovTrack](https://www.govtrack.us/congress/votes). A webapp is probably the simplest and most accessible way to do this. For reference, the [Internet Archive](http://archive.org/details/trumparchive) has already built a useful beginning to this. At that point, we need to think much harder about compartmentalization and security.
+The long term goal is that videos should become hyperlinked by their metadata, much like [OpenParliament](https://openparliament.ca/search/?q=%22rights+and+freedoms%22) or [GovTrack](https://www.govtrack.us/congress/votes) do for legislation and the legislative process. A webapp is probably the simplest and most accessible way to provide this. For reference, the [Internet Archive](http://archive.org/details/trumparchive) has already built a useful beginning, but it's worth prototyping our own design.
 
-As an additional UI feature, there should be a page for crowd-sourcing tags for unrecognized faces.
+In addition to cross-referencing, there should be an interface that crowd-sources labels for the unrecognized faces.
+
+If/when we deploy publicly we need to think much harder about compartmentalization and security.
 
 Once we have something useful, we should reach out to the Internet Archive and see if they would like to integrate our work.
