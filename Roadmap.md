@@ -19,12 +19,20 @@ The detailed spec for how to go about this follows.
 
 The master face tagger script is run like
 ```
-faces vid
+faces vid.ext
 ```
-and outputs
+and outputs who is in each frame of the video:
 
 ```
+frame NN: Albert
+frame NN: Frank
+frame YY: Nyogma
+frame ZZ: Ho Chin
+```
 
+plus as a side effect, the unrecognized faces as cropped and saved
+```
+vid/unrecognized/frame$FRAME_face$ID.png
 ```
 
 To do this, it uses a data pipeline like this:
